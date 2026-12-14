@@ -1,41 +1,28 @@
-# Deutsch Daily – Fluency 2.0
+# Deutsch Daily 5.0 — Word Families
 
-A self-contained English-to-German learning app for an adult intermediate learner in Switzerland. The vocabulary levels are approximate teaching bands, not an official CEFR list or a guarantee of native-level fluency. Swiss Standard German spelling (ss) is used, and regional terms and informal expressions are labelled where relevant.
+## Update your existing app
+1. On the learner's phone, export a backup under Progress → Data & settings → Export progress.
+2. Unzip this update and upload all extracted files to the root of the EXISTING deutsch-daily GitHub repository; replace matching files and commit. The repository URL and manifest identity are unchanged. Keep the .nojekyll file if it already exists.
+3. After GitHub Pages finishes deploying, open the installed app online, close and reopen if necessary. The service worker cache has changed to deutsch-daily-v5.
+4. Tap Words → Word families. Switch back to Individual words anytime. The mode and level are remembered. Choose a family to see translations, part of speech, model sentences and audio. Practise with multiple choice, written cloze or mixed practice. Each family member has one model sentence. English cues specify the intended answer; Swiss spelling and common umlaut transliterations are accepted. Family progress is separate and included in progress exports. Old backups remain supported.
+5. Existing vocabulary and grammar data and storage keys are unchanged. The private LanGeek vocabulary pack remains separately stored on the device; do not upload that JSON or a private preview to GitHub. Re-import only if the pack is missing.
 
-## Content and practice
-- 3,237 German learning entries (3,235 distinct German forms; two original entries are retained in separate contexts to preserve progress) (including 534 natural expressions, collocations, idioms and sentence patterns), grouped into 41 topics. B1: 1,049; B2: 1,001; C1: 653; Natural: 534.
-- 287 entries include German example sentences. Many of the expressions are themselves usable utterances. Not every individual word has an example.
-- 20 grammar lessons, 100 questions, including paired connectors, passive alternatives, nominalisation, reported speech, participle modifiers and modal particles.
-- Stage selection; English-to-German flashcards and written recall; German-to-English quizzes; listening recognition; noun article quizzes; dictionary search; spaced repetition; retry missed items; optional self-marking for valid alternate translations.
-- Daily mixed practice introduces new cards using flashcards and reviews previously seen cards in mixed modes. New words are weighted towards practical verbs, adjectives and common expressions. Due review works across all levels. Daily goals: 5, 10, 15, 20, 30, 40, 50 answers. A correct rating advances a word's interval to 1, 3, 7, 14 or 30 days; a miss makes it due immediately. Three consecutive correct ratings or answers count as app mastery, not real-world proficiency.
-- Speech uses device-provided German text-to-speech; audio quality and offline availability depend on the installed voice. Written questions match the target wording and support Swiss/German ss/ß and umlaut transliterations. Other correct translations can be self-marked.
-- Data stays locally on the device. No login, analytics, backend or API key is required. Export/import JSON backups are available in Progress.
+## New material
+70 groups, 281 forms and 281 contextual prompts; 30 B1, 21 B2 and 19 C1 groups. Includes morphological derivatives, compounds, inflected forms in context, and a marked semantic connection (unentschlossen). Level labels are approximate and language content has not been professionally reviewed. Family practice tracks each prompt independently of individual vocabulary mastery. Daily activity includes family answers.
 
-## Run on your Mac
-1. Unzip, open the folder in VS Code.
-2. Run `python3 -m http.server 8000` in the VS Code terminal.
-3. Open `http://localhost:8000` in your browser. Stop with Ctrl+C.
+## Previous version details
+# Deutsch Daily 4.0 — A1–C1+ / Grammar Lab
 
-The standalone Preview HTML is for trying the app immediately. Use the full ZIP for hosting, installation and offline caching.
+## Upgrade existing GitHub Pages app
+1. In the installed app, open Progress → Export progress. Keep the backup.
+2. Extract the public update ZIP. Upload all files (including .nojekyll if visible) into the root of your EXISTING deutsch-daily GitHub repository, replacing files with the same names. Commit. Do not change the repository or URL.
+3. After GitHub Pages deploys, open the existing app online, close it and reopen if needed. The cache version is now deutsch-daily-v4. The original storage key and vocabulary/grammar/drill IDs are unchanged.
+4. Send the separate Deutsch-Daily-Private-Vocabulary-A1-B2.json file privately to the learner and save it in Files/Downloads on the phone. Do NOT upload it (or the private preview) to a public repository. The source PDFs restrict republication; use the private study copy only as permitted by the source rights.
+5. In the installed app itself, open Words → Private vocabulary library → Import vocabulary JSON. Choose the JSON file. Confirm 5,291 imported entries, giving 8,528 study entries total. No need to reinstall. Import separately on every device/browser/home-screen app. The app stores the vocabulary in local storage; if storage is cleared, re-import the file. Progress exports do not contain the private vocabulary pack.
+6. Open Grammar → Open Grammar Lab, then select B1, B2 or C1, a topic and exercise format. There are 447 lab drills, plus 100 original lesson questions (547 total). 267 new drills: 89 at each level. The CEFR labels for new exercises are approximate, not an exam certification.
 
-## Install on iPhone (free web app)
-1. Create a public repository at https://github.com/new named `deutsch-daily`, or use your existing repository from version 1.
-2. Upload the contents of the ZIP to the repository root (index.html must be at the top level). Commit. For a new repository go to Settings > Pages > Deploy from a branch > main > /(root), then save.
-3. Open the published HTTPS URL in Safari on the iPhone. Tap Share > Add to Home Screen, enable Open as Web App if shown and tap Add.
-4. Open the installed icon while connected to the internet; visit the app and wait for its service worker to finish caching. Test text practice in Airplane Mode. The preview HTML is not installable by itself.
+## Content
+Original 3,237 vocabulary entries and 20 grammar lessons are retained. Private import contains every row in the provided LanGeek PDFs: A1 676, A2 912, B1 1,692, B2 2,011 (246 lessons). The source spelling, lesson titles, English glosses and source page references are retained. Source overlaps are separate study cards (8,528 entries are not 8,528 unique headwords). Source inaccuracies, missing pronunciations and non-IPA pronunciation strings are not professionally corrected. German voice playback uses the device speech engine. Swiss/German spelling is accepted by written answer normalization.
 
-Apple instructions: https://support.apple.com/guide/iphone/iphea86e5236/ios
-GitHub Pages: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-
-## Upgrade from version 1
-Export a backup in the old app's Progress screen before updating. The existing 162 vocabulary IDs and 14 grammar IDs and local storage key are retained. Commit the replacement files to the SAME GitHub Pages repository and path. Reopen online and reload as needed. If progress was previously stored under a different browser origin, import the JSON backup instead. Existing installed app identity (manifest id) is unchanged. The new service worker cache is version 2. Browser storage may be cleared or evicted; the app does not sync across devices.
-
-## Edit the project
-- `data.js` is the authoritative live vocabulary and grammar content; IDs must remain stable to retain progress.
-- `vocabulary.csv` is a UTF-8 export of all current entries for browsing/editing in other tools; CSV edits do not automatically update data.js.
-- `vocab.tsv`, `expanded.tsv`, and `grammar.py` contain the original authoring material. The original grammar.py does not include the six additional lessons; these are in data.js.
-- `app.js`, `style.css`, `index.html`: app logic, styling and layout.
-- `manifest.webmanifest`, icons, `sw.js`: install identity and cache. Increment the service-worker cache name on subsequent releases. Do not upload progress backups or personal information to the public repository.
-
-## Verification and limitations
-JavaScript syntax and mobile-sized Chromium UI flows were checked for all major modes, level selection, search, missed-answer retry, self-marking, grammar quizzes and progress using mocked local storage. Physical iPhone installation, actual device speech output, and service-worker offline behavior on a hosted HTTPS site have not been end-to-end verified. Test these after publishing. All content was authored for this project and has not been professionally proofread. The list is not a complete native-speaker lexicon; conversation, reading, listening and writing outside the app remain essential.
+## Install / test
+Open your existing HTTPS GitHub Pages address in Safari (iOS) or Chrome (Android), add to Home Screen if not installed already. Test opening after disconnecting from network; actual service-worker caching and real-device storage retention have not been verified in this environment. Keep the progress backup and private JSON. Do not upload the private HTML preview.
