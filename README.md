@@ -1,3 +1,11 @@
+# Deutsch Daily 6.0 — B1 includes foundations
+
+- A1 and A2 are no longer separate learning tracks. All 1,588 A1/A2 entries from the private pack are assigned to B1, along with the existing B1 entries. B2, C1, Natural and All remain available.
+- The existing private vocabulary pack is compatible, and is remapped automatically on loading or importing. Its IDs, original source level, English glosses and stored progress remain unchanged. An old selected A1/A2 level becomes B1.
+- The public update intentionally does not include the supplied PDF vocabulary. If the pack is missing, use Words → Private vocabulary library → Import vocabulary JSON on the installed app. Do not publish the private JSON or private preview.
+- Export progress as a precaution; upload the extracted public ZIP files to the root of the existing repository, replacing matching files. Keep the same URL. Reopen the app online after deployment. The cache is now deutsch-daily-v6.
+- The word families and grammar banks are unchanged.
+
 # Deutsch Daily 5.0 — Word Families
 
 ## Update your existing app
